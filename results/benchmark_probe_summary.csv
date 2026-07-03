@@ -1,0 +1,5 @@
+benchmark,num_examples,metric,score,scope
+WikiText-style next-byte ranking proxy,128,multiple-choice next-byte accuracy,0.234375,proxy subset; not official WikiText perplexity
+HellaSwag-style continuation ranking proxy,3,multiple-choice accuracy,0.333333,tiny native probe; not official HellaSwag score
+PIQA-style physical reasoning ranking proxy,3,multiple-choice accuracy,1.0,tiny native probe; not official PIQA score
+MT-Bench-style prompt ranking proxy,3,good-vs-weak response ranking accuracy,0.666667,native prompt ranking only; not official GPT-4-judged MT-Bench

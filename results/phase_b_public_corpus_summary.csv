@@ -1,0 +1,2 @@
+corpus_dir,jsonl_files,num_documents_loaded,train_docs,valid_docs,valid_ratio,tokenizer,vocab_size,seq_len,train_samples,valid_samples,train_bytes,valid_bytes,batch_size,task,source_note
+/kaggle/input/datasets/lebao135/public-corpus-wikitext103-jsonl/public-corpus-wikitext103-jsonl,"['train.jsonl', 'valid.jsonl']",5000,4500,500,0.1,deterministic UTF-8 byte-level tokenizer,256,64,20000,2000,8307630,948349,128,byte-level next-token prediction,Public JSONL corpus attached as Kaggle input; document-level train/validation split; deterministic byte-level tokenizer.

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local scratch and temporary helpers not meant for the public repo
+smoke_test_phase_c.py
+update_phase_bc_notebook.py
+tmp-wikitext-seed-123/
+public-corpus-tiny-jsonl/
+public-corpus-wikitext103-jsonl/
+lpc-ff-local-block-wise-forward-forward-learning.ipynb
+make_public_corpus_dataset.py
+
+# Local notebook/runtime outputs
+/mnt/
+/kaggle/working/
